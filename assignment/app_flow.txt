@@ -1,0 +1,24 @@
+uptime-monitor/
+│
+├── backend/
+│   ├── app.py
+│   ├── database.py
+│   ├── models.py
+│   ├── scheduler.py
+│   ├── ping_service.py
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── UrlTable.js
+│   │   ├── AddUrlForm.js
+│   │   └── api.js
+│   │
+│   ├── package.json
+│   └── Dockerfile
+│
+├── docker-compose.yml
+├── README.md
+└── AI_LOG.md
